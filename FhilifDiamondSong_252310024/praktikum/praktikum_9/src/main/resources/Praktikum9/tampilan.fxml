@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Praktikum9.Loginibik">
+   <children>
+      <Button layoutX="274.0" layoutY="259.0" mnemonicParsing="false" onAction="#HandleLogin" text="LOGIN" />
+      <Text layoutX="268.0" layoutY="78.0" strokeType="OUTSIDE" strokeWidth="0.0" text="KIIS IBIK" wrappingWidth="65.0">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </Text>
+      <TextField fx:id="Email" layoutX="226.0" layoutY="142.0" promptText="Email" />
+      <PasswordField fx:id="Password" layoutX="226.0" layoutY="175.0" promptText="Password" />
+   </children>
+</AnchorPane>
